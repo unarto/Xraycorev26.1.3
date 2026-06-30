@@ -3,7 +3,7 @@
 package net
 
 import (
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/unarto/Xraycorev26.1.3/common/errors"
 )
 
 func FindProcess(dest Destination) (int, string, string, error) {

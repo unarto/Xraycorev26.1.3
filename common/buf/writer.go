@@ -5,9 +5,9 @@ import (
 	"net"
 	"sync"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/features/stats"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	"github.com/unarto/Xraycorev26.1.3/common/errors"
+	"github.com/unarto/Xraycorev26.1.3/features/stats"
 )
 
 // BufferToBytesWriter is a Writer that writes alloc.Buffer into underlying writer.

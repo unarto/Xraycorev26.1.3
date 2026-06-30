@@ -1,9 +1,9 @@
-package retry // import "github.com/xtls/xray-core/common/retry"
+package retry // import "github.com/unarto/Xraycorev26.1.3/common/retry"
 
 import (
 	"time"
 
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/unarto/Xraycorev26.1.3/common/errors"
 )
 
 var ErrRetryFailed = errors.New("all retry attempts failed")

@@ -4,10 +4,10 @@ import (
 	"context"
 	"io"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/transport/internet/browser_dialer"
-	"github.com/xtls/xray-core/transport/internet/websocket"
+	"github.com/unarto/Xraycorev26.1.3/common/errors"
+	"github.com/unarto/Xraycorev26.1.3/common/net"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet/browser_dialer"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet/websocket"
 )
 
 // BrowserDialerClient implements splithttp.DialerClient in terms of browser dialer

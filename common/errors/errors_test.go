@@ -6,8 +6,8 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	. "github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/log"
+	. "github.com/unarto/Xraycorev26.1.3/common/errors"
+	"github.com/unarto/Xraycorev26.1.3/common/log"
 )
 
 func TestError(t *testing.T) {

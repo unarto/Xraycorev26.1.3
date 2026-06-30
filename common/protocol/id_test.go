@@ -3,8 +3,8 @@ package protocol_test
 import (
 	"testing"
 
-	. "github.com/xtls/xray-core/common/protocol"
-	"github.com/xtls/xray-core/common/uuid"
+	. "github.com/unarto/Xraycorev26.1.3/common/protocol"
+	"github.com/unarto/Xraycorev26.1.3/common/uuid"
 )
 
 func TestIdEquals(t *testing.T) {

@@ -3,7 +3,7 @@ package units_test
 import (
 	"testing"
 
-	"github.com/xtls/xray-core/common/units"
+	"github.com/unarto/Xraycorev26.1.3/common/units"
 )
 
 func TestByteSizes(t *testing.T) {

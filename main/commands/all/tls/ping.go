@@ -8,8 +8,8 @@ import (
 	"net"
 	"strconv"
 
-	"github.com/xtls/xray-core/main/commands/base"
-	. "github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/unarto/Xraycorev26.1.3/main/commands/base"
+	. "github.com/unarto/Xraycorev26.1.3/transport/internet/tls"
 )
 
 // cmdPing is the tls ping command

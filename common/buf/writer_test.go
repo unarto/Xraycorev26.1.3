@@ -8,9 +8,9 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"github.com/xtls/xray-core/common"
-	. "github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/transport/pipe"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	. "github.com/unarto/Xraycorev26.1.3/common/buf"
+	"github.com/unarto/Xraycorev26.1.3/transport/pipe"
 )
 
 func TestWriter(t *testing.T) {

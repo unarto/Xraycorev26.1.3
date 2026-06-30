@@ -7,8 +7,8 @@ import (
 	"io"
 	"time"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/crypto"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	"github.com/unarto/Xraycorev26.1.3/common/crypto"
 )
 
 func SealVMessAEADHeader(key [16]byte, data []byte) []byte {

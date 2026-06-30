@@ -3,14 +3,14 @@ package conf
 import (
 	"strings"
 
-	"github.com/xtls/xray-core/app/commander"
-	loggerservice "github.com/xtls/xray-core/app/log/command"
-	observatoryservice "github.com/xtls/xray-core/app/observatory/command"
-	handlerservice "github.com/xtls/xray-core/app/proxyman/command"
-	routerservice "github.com/xtls/xray-core/app/router/command"
-	statsservice "github.com/xtls/xray-core/app/stats/command"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/serial"
+	"github.com/unarto/Xraycorev26.1.3/app/commander"
+	loggerservice "github.com/unarto/Xraycorev26.1.3/app/log/command"
+	observatoryservice "github.com/unarto/Xraycorev26.1.3/app/observatory/command"
+	handlerservice "github.com/unarto/Xraycorev26.1.3/app/proxyman/command"
+	routerservice "github.com/unarto/Xraycorev26.1.3/app/router/command"
+	statsservice "github.com/unarto/Xraycorev26.1.3/app/stats/command"
+	"github.com/unarto/Xraycorev26.1.3/common/errors"
+	"github.com/unarto/Xraycorev26.1.3/common/serial"
 )
 
 type APIConfig struct {

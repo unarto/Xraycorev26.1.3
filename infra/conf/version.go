@@ -1,8 +1,8 @@
 package conf
 
 import (
-	"github.com/xtls/xray-core/app/version"
-	"github.com/xtls/xray-core/core"
+	"github.com/unarto/Xraycorev26.1.3/app/version"
+	"github.com/unarto/Xraycorev26.1.3/core"
 	"strconv"
 )
 

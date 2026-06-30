@@ -4,7 +4,7 @@ import (
 	"crypto/cipher"
 	"testing"
 
-	. "github.com/xtls/xray-core/common/crypto"
+	. "github.com/unarto/Xraycorev26.1.3/common/crypto"
 )
 
 const benchSize = 1024 * 1024

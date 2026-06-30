@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	. "github.com/xtls/xray-core/common/signal"
+	. "github.com/unarto/Xraycorev26.1.3/common/signal"
 )
 
 func TestActivityTimer(t *testing.T) {

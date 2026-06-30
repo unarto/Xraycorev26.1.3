@@ -3,7 +3,7 @@ package json
 import (
 	"io"
 
-	"github.com/xtls/xray-core/common/buf"
+	"github.com/unarto/Xraycorev26.1.3/common/buf"
 )
 
 // State is the internal state of parser.

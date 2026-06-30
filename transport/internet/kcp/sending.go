@@ -4,7 +4,7 @@ import (
 	"container/list"
 	"sync"
 
-	"github.com/xtls/xray-core/common/buf"
+	"github.com/unarto/Xraycorev26.1.3/common/buf"
 )
 
 type SendingWindow struct {

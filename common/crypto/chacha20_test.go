@@ -6,8 +6,8 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"github.com/xtls/xray-core/common"
-	. "github.com/xtls/xray-core/common/crypto"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	. "github.com/unarto/Xraycorev26.1.3/common/crypto"
 )
 
 func mustDecodeHex(s string) []byte {

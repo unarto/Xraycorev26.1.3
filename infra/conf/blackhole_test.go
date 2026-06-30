@@ -3,9 +3,9 @@ package conf_test
 import (
 	"testing"
 
-	"github.com/xtls/xray-core/common/serial"
-	. "github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/proxy/blackhole"
+	"github.com/unarto/Xraycorev26.1.3/common/serial"
+	. "github.com/unarto/Xraycorev26.1.3/infra/conf"
+	"github.com/unarto/Xraycorev26.1.3/proxy/blackhole"
 )
 
 func TestHTTPResponseJSON(t *testing.T) {

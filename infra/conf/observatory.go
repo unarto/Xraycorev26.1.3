@@ -3,10 +3,10 @@ package conf
 import (
 	"google.golang.org/protobuf/proto"
 
-	"github.com/xtls/xray-core/app/observatory"
-	"github.com/xtls/xray-core/app/observatory/burst"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/infra/conf/cfgcommon/duration"
+	"github.com/unarto/Xraycorev26.1.3/app/observatory"
+	"github.com/unarto/Xraycorev26.1.3/app/observatory/burst"
+	"github.com/unarto/Xraycorev26.1.3/common/errors"
+	"github.com/unarto/Xraycorev26.1.3/infra/conf/cfgcommon/duration"
 )
 
 type ObservatoryConfig struct {

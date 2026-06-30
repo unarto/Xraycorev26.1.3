@@ -8,10 +8,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/testing/servers/tcp"
-	"github.com/xtls/xray-core/transport/internet"
-	. "github.com/xtls/xray-core/transport/internet/tcp"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	"github.com/unarto/Xraycorev26.1.3/testing/servers/tcp"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet"
+	. "github.com/unarto/Xraycorev26.1.3/transport/internet/tcp"
 )
 
 func TestGetOriginalDestination(t *testing.T) {

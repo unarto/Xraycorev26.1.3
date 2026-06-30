@@ -1,4 +1,4 @@
-package protocol // import "github.com/xtls/xray-core/common/protocol"
+package protocol // import "github.com/unarto/Xraycorev26.1.3/common/protocol"
 
 import (
 	"errors"

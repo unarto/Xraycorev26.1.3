@@ -3,8 +3,8 @@ package conf
 import (
 	"strings"
 
-	"github.com/xtls/xray-core/app/log"
-	clog "github.com/xtls/xray-core/common/log"
+	"github.com/unarto/Xraycorev26.1.3/app/log"
+	clog "github.com/unarto/Xraycorev26.1.3/common/log"
 )
 
 func DefaultLogConfig() *log.Config {

@@ -1,7 +1,7 @@
 package conf
 
 import (
-	"github.com/xtls/xray-core/proxy/tun"
+	"github.com/unarto/Xraycorev26.1.3/proxy/tun"
 	"google.golang.org/protobuf/proto"
 )
 

@@ -1,7 +1,7 @@
 package dokodemo
 
 import (
-	"github.com/xtls/xray-core/common/net"
+	"github.com/unarto/Xraycorev26.1.3/common/net"
 )
 
 // GetPredefinedAddress returns the defined address from proto config. Null if address is not valid.

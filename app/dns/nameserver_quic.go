@@ -9,14 +9,14 @@ import (
 	"time"
 
 	"github.com/apernet/quic-go"
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/log"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/protocol/dns"
-	"github.com/xtls/xray-core/common/session"
-	dns_feature "github.com/xtls/xray-core/features/dns"
-	"github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/unarto/Xraycorev26.1.3/common/buf"
+	"github.com/unarto/Xraycorev26.1.3/common/errors"
+	"github.com/unarto/Xraycorev26.1.3/common/log"
+	"github.com/unarto/Xraycorev26.1.3/common/net"
+	"github.com/unarto/Xraycorev26.1.3/common/protocol/dns"
+	"github.com/unarto/Xraycorev26.1.3/common/session"
+	dns_feature "github.com/unarto/Xraycorev26.1.3/features/dns"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet/tls"
 	"golang.org/x/net/http2"
 )
 

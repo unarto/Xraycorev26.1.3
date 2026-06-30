@@ -1,7 +1,7 @@
 package routing
 
 import (
-	"github.com/xtls/xray-core/common/net"
+	"github.com/unarto/Xraycorev26.1.3/common/net"
 )
 
 // Context is a feature to store connection information for routing.

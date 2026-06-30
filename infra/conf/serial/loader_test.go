@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xtls/xray-core/infra/conf/serial"
+	"github.com/unarto/Xraycorev26.1.3/infra/conf/serial"
 )
 
 func TestLoaderError(t *testing.T) {

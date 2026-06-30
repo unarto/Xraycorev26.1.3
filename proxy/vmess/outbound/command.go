@@ -2,8 +2,8 @@ package outbound
 
 import (
 
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/protocol"
+	"github.com/unarto/Xraycorev26.1.3/common/net"
+	"github.com/unarto/Xraycorev26.1.3/common/protocol"
 )
 
 // As a stub command consumer.

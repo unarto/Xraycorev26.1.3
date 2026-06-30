@@ -6,8 +6,8 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"github.com/xtls/xray-core/common"
-	. "github.com/xtls/xray-core/infra/conf/json"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	. "github.com/unarto/Xraycorev26.1.3/infra/conf/json"
 )
 
 func TestReader(t *testing.T) {

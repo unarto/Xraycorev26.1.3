@@ -7,7 +7,7 @@
 package tls
 
 import (
-	internet "github.com/xtls/xray-core/transport/internet"
+	internet "github.com/unarto/Xraycorev26.1.3/transport/internet"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

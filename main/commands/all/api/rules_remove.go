@@ -3,8 +3,8 @@ package api
 import (
 	"fmt"
 
-	routerService "github.com/xtls/xray-core/app/router/command"
-	"github.com/xtls/xray-core/main/commands/base"
+	routerService "github.com/unarto/Xraycorev26.1.3/app/router/command"
+	"github.com/unarto/Xraycorev26.1.3/main/commands/base"
 )
 
 var cmdRemoveRules = &base.Command{

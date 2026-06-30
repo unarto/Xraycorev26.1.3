@@ -7,8 +7,8 @@
 package socks
 
 import (
-	net "github.com/xtls/xray-core/common/net"
-	protocol "github.com/xtls/xray-core/common/protocol"
+	net "github.com/unarto/Xraycorev26.1.3/common/net"
+	protocol "github.com/unarto/Xraycorev26.1.3/common/protocol"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

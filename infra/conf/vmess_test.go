@@ -3,13 +3,13 @@ package conf_test
 import (
 	"testing"
 
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/protocol"
-	"github.com/xtls/xray-core/common/serial"
-	. "github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/proxy/vmess"
-	"github.com/xtls/xray-core/proxy/vmess/inbound"
-	"github.com/xtls/xray-core/proxy/vmess/outbound"
+	"github.com/unarto/Xraycorev26.1.3/common/net"
+	"github.com/unarto/Xraycorev26.1.3/common/protocol"
+	"github.com/unarto/Xraycorev26.1.3/common/serial"
+	. "github.com/unarto/Xraycorev26.1.3/infra/conf"
+	"github.com/unarto/Xraycorev26.1.3/proxy/vmess"
+	"github.com/unarto/Xraycorev26.1.3/proxy/vmess/inbound"
+	"github.com/unarto/Xraycorev26.1.3/proxy/vmess/outbound"
 )
 
 func TestVMessOutbound(t *testing.T) {

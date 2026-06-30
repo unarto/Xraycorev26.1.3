@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/apernet/quic-go"
-	"github.com/xtls/xray-core/common/net"
+	"github.com/unarto/Xraycorev26.1.3/common/net"
 )
 
 type interConn struct {

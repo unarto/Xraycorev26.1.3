@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/infra/conf/cfgcommon/duration"
+	"github.com/unarto/Xraycorev26.1.3/infra/conf/cfgcommon/duration"
 )
 
 type testWithDuration struct {

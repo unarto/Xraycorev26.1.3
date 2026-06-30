@@ -1,7 +1,7 @@
 package hysteria
 
 import (
-	"github.com/xtls/xray-core/transport/internet/hysteria/padding"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet/hysteria/padding"
 )
 
 var (

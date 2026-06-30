@@ -3,8 +3,8 @@ package conf_test
 import (
 	"testing"
 
-	. "github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/proxy/http"
+	. "github.com/unarto/Xraycorev26.1.3/infra/conf"
+	"github.com/unarto/Xraycorev26.1.3/proxy/http"
 )
 
 func TestHTTPServerConfig(t *testing.T) {

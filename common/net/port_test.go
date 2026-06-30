@@ -3,7 +3,7 @@ package net_test
 import (
 	"testing"
 
-	. "github.com/xtls/xray-core/common/net"
+	. "github.com/unarto/Xraycorev26.1.3/common/net"
 )
 
 func TestPortRangeContains(t *testing.T) {

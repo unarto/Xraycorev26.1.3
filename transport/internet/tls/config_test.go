@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/protocol/tls/cert"
-	. "github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	"github.com/unarto/Xraycorev26.1.3/common/protocol/tls/cert"
+	. "github.com/unarto/Xraycorev26.1.3/transport/internet/tls"
 )
 
 func TestCertificateIssuing(t *testing.T) {

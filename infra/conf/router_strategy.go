@@ -4,9 +4,9 @@ import (
 	"google.golang.org/protobuf/proto"
 	"strings"
 
-	"github.com/xtls/xray-core/app/observatory/burst"
-	"github.com/xtls/xray-core/app/router"
-	"github.com/xtls/xray-core/infra/conf/cfgcommon/duration"
+	"github.com/unarto/Xraycorev26.1.3/app/observatory/burst"
+	"github.com/unarto/Xraycorev26.1.3/app/router"
+	"github.com/unarto/Xraycorev26.1.3/infra/conf/cfgcommon/duration"
 )
 
 const (

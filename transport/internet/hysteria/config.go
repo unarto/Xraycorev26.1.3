@@ -1,9 +1,9 @@
 package hysteria
 
 import (
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/transport/internet"
-	"github.com/xtls/xray-core/transport/internet/hysteria/padding"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet/hysteria/padding"
 )
 
 const (

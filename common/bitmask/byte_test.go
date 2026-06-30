@@ -3,7 +3,7 @@ package bitmask_test
 import (
 	"testing"
 
-	. "github.com/xtls/xray-core/common/bitmask"
+	. "github.com/unarto/Xraycorev26.1.3/common/bitmask"
 )
 
 func TestBitmaskByte(t *testing.T) {

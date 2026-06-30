@@ -1,4 +1,4 @@
-package platform // import "github.com/xtls/xray-core/common/platform"
+package platform // import "github.com/unarto/Xraycorev26.1.3/common/platform"
 
 import (
 	"os"

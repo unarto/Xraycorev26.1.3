@@ -7,9 +7,9 @@ import (
 	"reflect"
 	"strings"
 
-	cnet "github.com/xtls/xray-core/common/net"
-	cserial "github.com/xtls/xray-core/common/serial"
-	"github.com/xtls/xray-core/infra/conf"
+	cnet "github.com/unarto/Xraycorev26.1.3/common/net"
+	cserial "github.com/unarto/Xraycorev26.1.3/common/serial"
+	"github.com/unarto/Xraycorev26.1.3/infra/conf"
 )
 
 func MarshalToJson(v interface{}, insertTypeInfo bool) (string, bool) {

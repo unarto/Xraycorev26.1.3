@@ -3,18 +3,18 @@ package loopback
 import (
 	"context"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/net/cnc"
-	"github.com/xtls/xray-core/common/retry"
-	"github.com/xtls/xray-core/common/session"
-	"github.com/xtls/xray-core/common/task"
-	"github.com/xtls/xray-core/core"
-	"github.com/xtls/xray-core/features/routing"
-	"github.com/xtls/xray-core/transport"
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	"github.com/unarto/Xraycorev26.1.3/common/buf"
+	"github.com/unarto/Xraycorev26.1.3/common/errors"
+	"github.com/unarto/Xraycorev26.1.3/common/net"
+	"github.com/unarto/Xraycorev26.1.3/common/net/cnc"
+	"github.com/unarto/Xraycorev26.1.3/common/retry"
+	"github.com/unarto/Xraycorev26.1.3/common/session"
+	"github.com/unarto/Xraycorev26.1.3/common/task"
+	"github.com/unarto/Xraycorev26.1.3/core"
+	"github.com/unarto/Xraycorev26.1.3/features/routing"
+	"github.com/unarto/Xraycorev26.1.3/transport"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet"
 )
 
 type Loopback struct {

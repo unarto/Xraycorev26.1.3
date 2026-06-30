@@ -3,8 +3,8 @@ package splithttp_test
 import (
 	"testing"
 
-	"github.com/xtls/xray-core/common"
-	. "github.com/xtls/xray-core/transport/internet/splithttp"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	. "github.com/unarto/Xraycorev26.1.3/transport/internet/splithttp"
 )
 
 func Test_regression_readzero(t *testing.T) {

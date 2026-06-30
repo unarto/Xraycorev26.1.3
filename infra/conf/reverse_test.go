@@ -3,8 +3,8 @@ package conf_test
 import (
 	"testing"
 
-	"github.com/xtls/xray-core/app/reverse"
-	"github.com/xtls/xray-core/infra/conf"
+	"github.com/unarto/Xraycorev26.1.3/app/reverse"
+	"github.com/unarto/Xraycorev26.1.3/infra/conf"
 )
 
 func TestReverseConfig(t *testing.T) {

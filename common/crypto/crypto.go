@@ -1,5 +1,5 @@
 // Package crypto provides common crypto libraries for Xray.
-package crypto // import "github.com/xtls/xray-core/common/crypto"
+package crypto // import "github.com/unarto/Xraycorev26.1.3/common/crypto"
 
 import (
 	"crypto/rand"

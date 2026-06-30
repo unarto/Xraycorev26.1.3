@@ -7,7 +7,7 @@
 package http
 
 import (
-	protocol "github.com/xtls/xray-core/common/protocol"
+	protocol "github.com/unarto/Xraycorev26.1.3/common/protocol"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

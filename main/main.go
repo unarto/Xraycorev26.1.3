@@ -4,8 +4,8 @@ import (
 	"flag"
 	"os"
 
-	"github.com/xtls/xray-core/main/commands/base"
-	_ "github.com/xtls/xray-core/main/distro/all"
+	"github.com/unarto/Xraycorev26.1.3/main/commands/base"
+	_ "github.com/unarto/Xraycorev26.1.3/main/distro/all"
 )
 
 func main() {

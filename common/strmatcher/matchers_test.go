@@ -3,8 +3,8 @@ package strmatcher_test
 import (
 	"testing"
 
-	"github.com/xtls/xray-core/common"
-	. "github.com/xtls/xray-core/common/strmatcher"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	. "github.com/unarto/Xraycorev26.1.3/common/strmatcher"
 )
 
 func TestMatcher(t *testing.T) {

@@ -1,6 +1,6 @@
 package observatory
 
-import "github.com/xtls/xray-core/common/errors"
+import "github.com/unarto/Xraycorev26.1.3/common/errors"
 
 type errorCollector struct {
 	errors *errors.Error

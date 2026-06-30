@@ -1,7 +1,7 @@
 package features
 
 import (
-	"github.com/xtls/xray-core/common"
+	"github.com/unarto/Xraycorev26.1.3/common"
 )
 
 // Feature is the interface for Xray features. All features must implement this interface.

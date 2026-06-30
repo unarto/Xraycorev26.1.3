@@ -6,9 +6,9 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/google/go-cmp/cmp/cmpopts"
-	"github.com/xtls/xray-core/app/stats"
-	. "github.com/xtls/xray-core/app/stats/command"
-	"github.com/xtls/xray-core/common"
+	"github.com/unarto/Xraycorev26.1.3/app/stats"
+	. "github.com/unarto/Xraycorev26.1.3/app/stats/command"
+	"github.com/unarto/Xraycorev26.1.3/common"
 )
 
 func TestGetStats(t *testing.T) {

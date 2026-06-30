@@ -1,7 +1,7 @@
 package convert
 
 import (
-	"github.com/xtls/xray-core/main/commands/base"
+	"github.com/unarto/Xraycorev26.1.3/main/commands/base"
 )
 
 // CmdConvert do config convertion

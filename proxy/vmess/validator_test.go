@@ -3,10 +3,10 @@ package vmess_test
 import (
 	"testing"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/protocol"
-	"github.com/xtls/xray-core/common/uuid"
-	. "github.com/xtls/xray-core/proxy/vmess"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	"github.com/unarto/Xraycorev26.1.3/common/protocol"
+	"github.com/unarto/Xraycorev26.1.3/common/uuid"
+	. "github.com/unarto/Xraycorev26.1.3/proxy/vmess"
 )
 
 func toAccount(a *Account) protocol.Account {

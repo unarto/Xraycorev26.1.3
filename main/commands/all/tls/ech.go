@@ -6,9 +6,9 @@ import (
 	"os"
 
 	"github.com/xtls/reality/hpke"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/main/commands/base"
-	"github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	"github.com/unarto/Xraycorev26.1.3/main/commands/base"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet/tls"
 	"golang.org/x/crypto/cryptobyte"
 )
 

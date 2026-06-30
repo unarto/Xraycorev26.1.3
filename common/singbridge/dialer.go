@@ -6,13 +6,13 @@ import (
 
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/net/cnc"
-	"github.com/xtls/xray-core/common/session"
-	"github.com/xtls/xray-core/proxy"
-	"github.com/xtls/xray-core/transport"
-	"github.com/xtls/xray-core/transport/internet"
-	"github.com/xtls/xray-core/transport/pipe"
+	"github.com/unarto/Xraycorev26.1.3/common/net"
+	"github.com/unarto/Xraycorev26.1.3/common/net/cnc"
+	"github.com/unarto/Xraycorev26.1.3/common/session"
+	"github.com/unarto/Xraycorev26.1.3/proxy"
+	"github.com/unarto/Xraycorev26.1.3/transport"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet"
+	"github.com/unarto/Xraycorev26.1.3/transport/pipe"
 )
 
 var _ N.Dialer = (*XrayDialer)(nil)

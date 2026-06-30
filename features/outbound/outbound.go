@@ -3,10 +3,10 @@ package outbound
 import (
 	"context"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/serial"
-	"github.com/xtls/xray-core/features"
-	"github.com/xtls/xray-core/transport"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	"github.com/unarto/Xraycorev26.1.3/common/serial"
+	"github.com/unarto/Xraycorev26.1.3/features"
+	"github.com/unarto/Xraycorev26.1.3/transport"
 )
 
 // Handler is the interface for handlers that process outbound connections.

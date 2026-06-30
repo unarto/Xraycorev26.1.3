@@ -1,9 +1,9 @@
-package log // import "github.com/xtls/xray-core/common/log"
+package log // import "github.com/unarto/Xraycorev26.1.3/common/log"
 
 import (
 	"sync"
 
-	"github.com/xtls/xray-core/common/serial"
+	"github.com/unarto/Xraycorev26.1.3/common/serial"
 )
 
 // Message is the interface for all log messages.

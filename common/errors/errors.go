@@ -1,17 +1,17 @@
 // Package errors is a drop-in replacement for Golang lib 'errors'.
-package errors // import "github.com/xtls/xray-core/common/errors"
+package errors // import "github.com/unarto/Xraycorev26.1.3/common/errors"
 
 import (
 	"context"
 	"runtime"
 	"strings"
 
-	c "github.com/xtls/xray-core/common/ctx"
-	"github.com/xtls/xray-core/common/log"
-	"github.com/xtls/xray-core/common/serial"
+	c "github.com/unarto/Xraycorev26.1.3/common/ctx"
+	"github.com/unarto/Xraycorev26.1.3/common/log"
+	"github.com/unarto/Xraycorev26.1.3/common/serial"
 )
 
-const trim = len("github.com/xtls/xray-core/")
+const trim = len("github.com/unarto/Xraycorev26.1.3/")
 
 type hasInnerError interface {
 	// Unwrap returns the underlying error of this one.

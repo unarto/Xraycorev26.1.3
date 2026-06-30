@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"io"
 
-	creflect "github.com/xtls/xray-core/common/reflect"
-	cserial "github.com/xtls/xray-core/common/serial"
-	"github.com/xtls/xray-core/main/commands/base"
-	"github.com/xtls/xray-core/main/confloader"
+	creflect "github.com/unarto/Xraycorev26.1.3/common/reflect"
+	cserial "github.com/unarto/Xraycorev26.1.3/common/serial"
+	"github.com/unarto/Xraycorev26.1.3/main/commands/base"
+	"github.com/unarto/Xraycorev26.1.3/main/confloader"
 )
 
 var cmdJson = &base.Command{

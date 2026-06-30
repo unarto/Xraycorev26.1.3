@@ -13,17 +13,17 @@ import (
 
 	"github.com/apernet/quic-go"
 	"github.com/apernet/quic-go/http3"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/task"
-	hyCtx "github.com/xtls/xray-core/proxy/hysteria/ctx"
-	"github.com/xtls/xray-core/transport/internet"
-	"github.com/xtls/xray-core/transport/internet/finalmask"
-	"github.com/xtls/xray-core/transport/internet/hysteria/congestion"
-	"github.com/xtls/xray-core/transport/internet/hysteria/udphop"
-	"github.com/xtls/xray-core/transport/internet/stat"
-	"github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/unarto/Xraycorev26.1.3/common"
+	"github.com/unarto/Xraycorev26.1.3/common/errors"
+	"github.com/unarto/Xraycorev26.1.3/common/net"
+	"github.com/unarto/Xraycorev26.1.3/common/task"
+	hyCtx "github.com/unarto/Xraycorev26.1.3/proxy/hysteria/ctx"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet/finalmask"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet/hysteria/congestion"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet/hysteria/udphop"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet/stat"
+	"github.com/unarto/Xraycorev26.1.3/transport/internet/tls"
 )
 
 type udpSessionManager struct {

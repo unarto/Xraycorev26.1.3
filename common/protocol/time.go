@@ -3,7 +3,7 @@ package protocol
 import (
 	"time"
 
-	"github.com/xtls/xray-core/common/dice"
+	"github.com/unarto/Xraycorev26.1.3/common/dice"
 )
 
 type Timestamp int64

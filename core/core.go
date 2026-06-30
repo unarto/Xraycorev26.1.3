@@ -13,7 +13,7 @@ import (
 	"fmt"
 	"runtime"
 
-	"github.com/xtls/xray-core/common/serial"
+	"github.com/unarto/Xraycorev26.1.3/common/serial"
 )
 
 var (

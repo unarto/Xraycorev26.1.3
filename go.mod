@@ -1,4 +1,4 @@
-module github.com/xtls/xray-core
+module github.com/unarto/Xraycorev26.1.3
 
 go 1.25.6
 

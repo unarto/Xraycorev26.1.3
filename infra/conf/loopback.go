@@ -1,7 +1,7 @@
 package conf
 
 import (
-	"github.com/xtls/xray-core/proxy/loopback"
+	"github.com/unarto/Xraycorev26.1.3/proxy/loopback"
 	"google.golang.org/protobuf/proto"
 )
 

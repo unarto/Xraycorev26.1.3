@@ -7,8 +7,8 @@
 package router
 
 import (
-	net "github.com/xtls/xray-core/common/net"
-	serial "github.com/xtls/xray-core/common/serial"
+	net "github.com/unarto/Xraycorev26.1.3/common/net"
+	serial "github.com/unarto/Xraycorev26.1.3/common/serial"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

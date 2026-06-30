@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	. "github.com/xtls/xray-core/common/protocol/http"
+	. "github.com/unarto/Xraycorev26.1.3/common/protocol/http"
 )
 
 func TestHTTPHeaders(t *testing.T) {

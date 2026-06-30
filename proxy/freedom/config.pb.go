@@ -7,8 +7,8 @@
 package freedom
 
 import (
-	protocol "github.com/xtls/xray-core/common/protocol"
-	internet "github.com/xtls/xray-core/transport/internet"
+	protocol "github.com/unarto/Xraycorev26.1.3/common/protocol"
+	internet "github.com/unarto/Xraycorev26.1.3/transport/internet"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

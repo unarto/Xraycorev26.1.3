@@ -5,7 +5,7 @@ import (
 	"testing"
 	_ "unsafe"
 
-	. "github.com/xtls/xray-core/core"
+	. "github.com/unarto/Xraycorev26.1.3/core"
 )
 
 func TestFromContextPanic(t *testing.T) {

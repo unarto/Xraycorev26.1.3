@@ -3,7 +3,7 @@ package wireguard
 import (
 	"context"
 
-	"github.com/xtls/xray-core/common"
+	"github.com/unarto/Xraycorev26.1.3/common"
 )
 
 type Wireguard struct{}

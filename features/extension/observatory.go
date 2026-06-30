@@ -3,7 +3,7 @@ package extension
 import (
 	"context"
 
-	"github.com/xtls/xray-core/features"
+	"github.com/unarto/Xraycorev26.1.3/features"
 	"google.golang.org/protobuf/proto"
 )
 

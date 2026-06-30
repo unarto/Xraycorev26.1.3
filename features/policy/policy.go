@@ -5,8 +5,8 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/xtls/xray-core/common/platform"
-	"github.com/xtls/xray-core/features"
+	"github.com/unarto/Xraycorev26.1.3/common/platform"
+	"github.com/unarto/Xraycorev26.1.3/features"
 )
 
 // Timeout contains limits for connection timeout.

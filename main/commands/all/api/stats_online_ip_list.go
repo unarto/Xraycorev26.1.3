@@ -1,8 +1,8 @@
 package api
 
 import (
-	statsService "github.com/xtls/xray-core/app/stats/command"
-	"github.com/xtls/xray-core/main/commands/base"
+	statsService "github.com/unarto/Xraycorev26.1.3/app/stats/command"
+	"github.com/unarto/Xraycorev26.1.3/main/commands/base"
 )
 
 var cmdOnlineStatsIpList = &base.Command{
